@@ -1,0 +1,11 @@
+timestamp,sender,recipient,subject,spf_status,dkim_status,dmarc_status,url,attachment,action
+2026-06-23 09:00:00,hr@company.com,john@company.com,Interview Schedule,Pass,Pass,Pass,None,None,Delivered
+2026-06-23 09:05:00,payroll@company.com,alice@company.com,Salary Statement,Pass,Pass,Pass,None,payslip.pdf,Delivered
+2026-06-23 09:10:00,support@microsoft-security.com,bob@company.com,Urgent Password Reset,Fail,Fail,Fail,http://secure-reset-login.com,password_reset.zip,Delivered
+2026-06-23 09:15:00,ceo.company@gmail.com,finance@company.com,Urgent Wire Transfer,Fail,Pass,Fail,None,None,Delivered
+2026-06-23 09:20:00,admin@office365-security.com,john@company.com,Account Verification Required,Fail,Fail,Fail,http://verify-office365.net,verification.html,Delivered
+2026-06-23 09:25:00,it@company.com,alice@company.com,VPN Maintenance Notice,Pass,Pass,Pass,None,None,Delivered
+2026-06-23 09:30:00,security-update@google-support.com,bob@company.com,Security Alert,Fail,Fail,Fail,http://google-security-check.net,security_update.zip,Delivered
+2026-06-23 09:35:00,finance@company.com,john@company.com,Invoice Attached,Pass,Pass,Pass,None,invoice.pdf,Delivered
+2026-06-23 09:40:00,ceo@company-support.com,finance@company.com,Confidential Payment Request,Fail,Pass,Fail,None,None,Delivered
+2026-06-23 09:45:00,noreply@amazon-security.com,alice@company.com,Amazon Account Suspended,Fail,Fail,Fail,http://amazon-verify-user.net,amazon_notice.zip,Delivered
